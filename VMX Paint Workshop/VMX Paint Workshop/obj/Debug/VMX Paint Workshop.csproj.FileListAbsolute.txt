@@ -1,0 +1,16 @@
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\bin\Debug\VMX Paint Workshop.exe.config
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\bin\Debug\VMX Paint Workshop.exe
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\bin\Debug\VMX Paint Workshop.pdb
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX Paint Workshop.csproj.AssemblyReference.cache
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\App.g.cs
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX Paint Workshop_MarkupCompile.cache
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX Paint Workshop_MarkupCompile.lref
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX Paint Workshop.g.resources
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX_Paint_Workshop.Properties.Resources.resources
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX Paint Workshop.csproj.GenerateResource.cache
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX Paint Workshop.csproj.CoreCompileInputs.cache
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX Paint Workshop.exe
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\VMX Paint Workshop.pdb
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\App.baml
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\MainWindow.g.cs
+C:\Users\asher\source\repos\VMX Paint Workshop\VMX Paint Workshop\obj\Debug\MainWindow.baml
